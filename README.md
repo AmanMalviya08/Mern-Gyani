@@ -20,6 +20,7 @@ A complete, structured collection of 50 interview questions across **JavaScript*
 13. [How do `map`, `filter`, `reduce`, and `forEach` differ?](01-javascript/13-map-filter-reduce-foreach.md)
 14. [What are event bubbling, capturing, and delegation?](01-javascript/14-event-bubbling-capturing-delegation.md)
 15. [In TypeScript, what is the difference between `interface` and `type`, and why use generics?](01-javascript/15-typescript-interface-type-generics.md)
+16. [JavaScript Polyfills and Design Patterns](01-javascript/16-polyfills-and-patterns.md)
 
 ## Node.js (16–28)
 16. [How does Node.js handle many requests on a single thread?](02-nodejs/16-nodejs-single-thread-concurrency.md)

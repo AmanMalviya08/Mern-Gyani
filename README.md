@@ -62,3 +62,5 @@ A complete, structured collection of 50 interview questions across **JavaScript*
 48. [How do you optimize a long `FlatList` in React Native?](04-react-and-react-native/48-optimizing-react-native-flatlist.md)
 49. [How did you implement background location tracking without draining the battery?](04-react-and-react-native/49-background-location-battery-optimization.md)
 50. [How do you manage a Socket.IO connection in React and avoid duplicate listeners?](04-react-and-react-native/50-socketio-react-duplicate-listeners.md)
+51. [Complete Guide to All React Hooks](04-react-and-react-native/51-all-react-hooks-guide.md)
+52. [Redux: Old (Legacy Redux) vs. New (Redux Toolkit / RTK)](04-react-and-react-native/52-redux-old-vs-new-rtk.md)
